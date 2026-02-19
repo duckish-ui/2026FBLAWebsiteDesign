@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Algebra 1 Study Group",
+    "description": "Working on linear equations and graphing. Great for beginners!",
+    "mathLevel": "Algebra 1",
+    "date": "2024-03-25",
+    "time": "3:00 PM",
+    "maxParticipants": 10,
+    "status": "upcoming",
+    "createdByName": "Sarah Chen"
+  },
+  {
+    "title": "Calculus 1 Problem Solving",
+    "description": "Practice limits, derivatives, and applications. Bring your questions!",
+    "mathLevel": "Calculus 1",
+    "date": "2024-03-26",
+    "time": "4:30 PM",
+    "maxParticipants": 12,
+    "status": "upcoming",
+    "createdByName": "Michael Torres"
+  },
+  {
+    "title": "Geometry Proofs Workshop",
+    "description": "Learn how to write clear and logical geometry proofs.",
+    "mathLevel": "Geometry",
+    "date": "2024-03-27",
+    "time": "2:00 PM",
+    "maxParticipants": 8,
+    "status": "upcoming",
+    "createdByName": "Emma Davis"
+  },
+  {
+    "title": "Algebra 2 - Quadratics Deep Dive",
+    "description": "Master quadratic functions, completing the square, and the quadratic formula.",
+    "mathLevel": "Algebra 2",
+    "date": "2024-03-28",
+    "time": "3:30 PM",
+    "maxParticipants": 15,
+    "status": "upcoming",
+    "createdByName": "Alex Kim"
+  },
+  {
+    "title": "Precalculus Trig Review",
+    "description": "Unit circle, trig identities, and solving trig equations.",
+    "mathLevel": "Precalculus",
+    "date": "2024-03-29",
+    "time": "5:00 PM",
+    "maxParticipants": 10,
+    "status": "upcoming",
+    "createdByName": "Jessica Wong"
+  },
+  {
+    "title": "Calculus 2 - Integration Techniques",
+    "description": "U-substitution, integration by parts, and partial fractions.",
+    "mathLevel": "Calculus 2",
+    "date": "2024-03-30",
+    "time": "1:00 PM",
+    "maxParticipants": 12,
+    "status": "upcoming",
+    "createdByName": "David Lee"
+  },
+  {
+    "title": "Statistics Study Session",
+    "description": "Probability distributions, hypothesis testing, and confidence intervals.",
+    "mathLevel": "Statistics",
+    "date": "2024-03-31",
+    "time": "4:00 PM",
+    "maxParticipants": 15,
+    "status": "upcoming",
+    "createdByName": "Rachel Martinez"
+  },
+  {
+    "title": "Linear Algebra Basics",
+    "description": "Vectors, matrices, and linear transformations for beginners.",
+    "mathLevel": "Linear Algebra",
+    "date": "2024-04-01",
+    "time": "2:30 PM",
+    "maxParticipants": 10,
+    "status": "upcoming",
+    "createdByName": "Kevin Zhang"
+  },
+  {
+    "title": "Calculus 3 Study Group",
+    "description": "Multivariable calculus, partial derivatives, and double integrals.",
+    "mathLevel": "Calculus 3",
+    "date": "2024-04-02",
+    "time": "3:00 PM",
+    "maxParticipants": 8,
+    "status": "upcoming",
+    "createdByName": "Lisa Patel"
+  },
+  {
+    "title": "Pre-Algebra Fundamentals",
+    "description": "Building strong foundations in basic algebra concepts.",
+    "mathLevel": "Pre-Algebra",
+    "date": "2024-04-03",
+    "time": "4:30 PM",
+    "maxParticipants": 12,
+    "status": "upcoming",
+    "createdByName": "Marcus Johnson"
+  }
+]

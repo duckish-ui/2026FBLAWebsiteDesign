@@ -1,0 +1,112 @@
+[
+  {
+    "title": "Algebra 1 - Linear Equations Cheat Sheet",
+    "type": "notes",
+    "difficulty": "Easy",
+    "mathLevel": "Algebra 1",
+    "description": "Complete guide to solving linear equations with examples",
+    "uploadedByName": "System",
+    "downloads": 0
+  },
+  {
+    "title": "Algebra 1 - Factoring Polynomials",
+    "type": "notes",
+    "difficulty": "Medium",
+    "mathLevel": "Algebra 1",
+    "description": "Step-by-step factoring techniques",
+    "uploadedByName": "System",
+    "downloads": 0
+  },
+  {
+    "title": "Algebra 2 - Quadratic Functions Video",
+    "type": "video",
+    "difficulty": "Medium",
+    "mathLevel": "Algebra 2",
+    "description": "Understanding parabolas and quadratic equations",
+    "uploadedByName": "System",
+    "downloads": 0,
+    "url": "https://www.youtube.com/watch?v=example"
+  },
+  {
+    "title": "Algebra 2 - Exponential Growth Practice Quiz",
+    "type": "quiz",
+    "difficulty": "Hard",
+    "mathLevel": "Algebra 2",
+    "description": "Test your understanding of exponential functions",
+    "uploadedByName": "System",
+    "downloads": 0
+  },
+  {
+    "title": "Geometry - Triangle Properties",
+    "type": "notes",
+    "difficulty": "Easy",
+    "mathLevel": "Geometry",
+    "description": "All triangle theorems and properties",
+    "uploadedByName": "System",
+    "downloads": 0
+  },
+  {
+    "title": "Precalculus - Trigonometry Unit Circle",
+    "type": "notes",
+    "difficulty": "Medium",
+    "mathLevel": "Precalculus",
+    "description": "Complete unit circle with all values",
+    "uploadedByName": "System",
+    "downloads": 0
+  },
+  {
+    "title": "Calculus 1 - Limits and Derivatives",
+    "type": "notes",
+    "difficulty": "Hard",
+    "mathLevel": "Calculus 1",
+    "description": "Introduction to calculus concepts",
+    "uploadedByName": "System",
+    "downloads": 0
+  },
+  {
+    "title": "Calculus 1 - Integration Techniques",
+    "type": "video",
+    "difficulty": "Hard",
+    "mathLevel": "Calculus 1",
+    "description": "Master integration methods",
+    "uploadedByName": "System",
+    "downloads": 0,
+    "url": "https://www.youtube.com/watch?v=example"
+  },
+  {
+    "title": "Calculus 2 - Series and Sequences",
+    "type": "notes",
+    "difficulty": "Hard",
+    "mathLevel": "Calculus 2",
+    "description": "Convergence tests and applications",
+    "uploadedByName": "System",
+    "downloads": 0
+  },
+  {
+    "title": "Calculus 3 - Multivariable Functions",
+    "type": "notes",
+    "difficulty": "Hard",
+    "mathLevel": "Calculus 3",
+    "description": "Partial derivatives and multiple integrals",
+    "uploadedByName": "System",
+    "downloads": 0
+  },
+  {
+    "title": "Statistics - Probability Basics",
+    "type": "notes",
+    "difficulty": "Medium",
+    "mathLevel": "Statistics",
+    "description": "Introduction to probability theory",
+    "uploadedByName": "System",
+    "downloads": 0
+  },
+  {
+    "title": "Linear Algebra - Matrix Operations",
+    "type": "notes",
+    "difficulty": "Hard",
+    "mathLevel": "Linear Algebra",
+    "description": "Matrix multiplication and transformations",
+    "uploadedByName": "System",
+    "downloads": 0
+  }
+]

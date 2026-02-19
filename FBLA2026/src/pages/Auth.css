@@ -1,0 +1,421 @@
+.auth-container {
+  min-height: 100vh;
+  background: var(--white);
+  display: flex;
+}
+
+.auth-split {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Left Side - Branding */
+.auth-branding {
+  flex: 1;
+  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-branding::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+  animation: pulse 15s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.5; }
+  50% { transform: scale(1.2); opacity: 0.8; }
+}
+
+.branding-content {
+  position: relative;
+  z-index: 1;
+  max-width: 500px;
+  color: var(--white);
+}
+
+.logo-large {
+  font-size: 5rem;
+  margin-bottom: 1.5rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.branding-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.tagline {
+  font-size: 1.3rem;
+  opacity: 0.95;
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.feature-item {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: var(--transition);
+}
+
+.feature-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateX(10px);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.feature-text h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.feature-text p {
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+/* Right Side - Form */
+.auth-form-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: var(--white);
+}
+
+.auth-box {
+  width: 100%;
+  max-width: 480px;
+}
+
+.auth-header {
+  margin-bottom: 2rem;
+}
+
+.auth-header h2 {
+  font-size: 2.2rem;
+  color: var(--black);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.auth-header p {
+  color: var(--gray-600);
+  font-size: 1rem;
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  background: var(--gray-50);
+  padding: 0.5rem;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--border);
+}
+
+.tab {
+  flex: 1;
+  padding: 0.875rem;
+  border: none;
+  background: transparent;
+  color: var(--gray-600);
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.tab:hover {
+  color: var(--primary);
+}
+
+.tab.active {
+  background: var(--white);
+  color: var(--primary);
+  box-shadow: 0 2px 8px rgba(96, 165, 250, 0.15);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  color: var(--black);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.form-group input {
+  padding: 1rem;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  transition: var(--transition);
+  background: var(--white);
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.1);
+}
+
+.form-group input::placeholder {
+  color: var(--gray-400);
+}
+
+.input-hint {
+  font-size: 0.85rem;
+  color: var(--gray-500);
+}
+
+.error-message {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 1rem;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  text-align: center;
+  border: 1px solid #fca5a5;
+  font-weight: 500;
+}
+
+.submit-btn {
+  padding: 1.125rem;
+  background: var(--primary-gradient);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-top: 0.5rem;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(96, 165, 250, 0.3);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 2rem 0;
+  color: var(--gray-400);
+  font-size: 0.9rem;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid var(--border);
+}
+
+.auth-divider span {
+  padding: 0 1rem;
+}
+
+.auth-footer {
+  text-align: center;
+}
+
+.auth-footer p {
+  color: var(--gray-600);
+  font-size: 0.95rem;
+}
+
+.auth-footer button {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  padding: 0;
+  font-size: 0.95rem;
+}
+
+.auth-footer button:hover {
+  text-decoration: underline;
+  color: var(--primary-dark);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .auth-branding {
+    display: none;
+  }
+
+  .auth-form-side {
+    flex: 1;
+  }
+}
+
+@media (max-width: 500px) {
+  .auth-form-side {
+    padding: 1rem;
+  }
+
+  .auth-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .auth-box {
+    max-width: 100%;
+  }
+}
+
+/* Additional polish */
+.auth-form-side::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 50%;
+  background: radial-gradient(circle at top right, rgba(96, 165, 250, 0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* ============================================
+   ADD THESE RULES TO YOUR EXISTING CSS FILES
+   (or paste into a global responsive.css)
+   ============================================ */
+
+/* ---- Auth.css additions ---- */
+@media (max-width: 600px) {
+  .auth-branding { display: none; }
+  .auth-form-side { padding: 1.5rem 1rem; }
+  .auth-header h2 { font-size: 1.8rem; }
+  .auth-box { max-width: 100%; }
+  .tab { font-size: 0.9rem; padding: 0.75rem; }
+}
+
+/* ---- Resources.css additions ---- */
+@media (max-width: 480px) {
+  .resources-container { padding: 1rem; }
+  .resources-header h1 { font-size: 1.8rem; }
+  .btn-upload { width: 100%; }
+  .resources-grid { grid-template-columns: 1fr; }
+  .modal-content { padding: 1.25rem; }
+  .resource-actions-modal { flex-direction: column; }
+}
+
+/* ---- Quizzes.css additions ---- */
+@media (max-width: 480px) {
+  .quizzes-container { padding: 1rem; }
+  .quizzes-header h1 { font-size: 1.8rem; }
+  .btn-create-quiz { width: 100%; }
+  .quizzes-grid { grid-template-columns: 1fr; }
+  .quiz-info { flex-direction: column; gap: 0.5rem; }
+  .score-circle { width: 120px; height: 120px; }
+  .score-number { font-size: 2.5rem; }
+  .answer-option { padding: 0.75rem; }
+}
+
+/* ---- Leaderboard.css additions ---- */
+@media (max-width: 480px) {
+  .leaderboard-container { padding: 1rem; }
+  .leaderboard-header h1 { font-size: 1.8rem; }
+  .prize-amount { font-size: 2rem; }
+  .rank-item { padding: 1rem; gap: 1rem; }
+  .rank-number { font-size: 1.5rem; min-width: 40px; }
+  .rank-badge { font-size: 0.85rem; padding: 0.4rem 0.75rem; }
+  .info-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---- Progress.css additions ---- */
+@media (max-width: 480px) {
+  .progress-container { padding: 1rem; }
+  .progress-header h1 { font-size: 1.8rem; }
+  .stats-overview { grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .overview-card { padding: 1rem; gap: 1rem; }
+  .overview-icon { font-size: 2rem; }
+  .overview-content h3 { font-size: 1.8rem; }
+  .progress-grid { grid-template-columns: 1fr; }
+}
+
+/* ---- Global touch targets ---- */
+@media (max-width: 768px) {
+  button, a, input, select, textarea {
+    min-height: 44px; /* Apple's recommended touch target size */
+  }
+
+  /* Prevent font size zoom on iOS when tapping inputs */
+  input, select, textarea {
+    font-size: 16px !important;
+  }
+}

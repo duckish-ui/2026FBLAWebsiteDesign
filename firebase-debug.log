@@ -1,0 +1,71 @@
+[debug] [2026-02-17T21:24:44.578Z] ----------------------------------------------------------------------
+[debug] [2026-02-17T21:24:44.581Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\vijay\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2026-02-17T21:24:44.581Z] CLI Version:   15.6.0
+[debug] [2026-02-17T21:24:44.581Z] Platform:      win32
+[debug] [2026-02-17T21:24:44.581Z] Node Version:  v22.17.1
+[debug] [2026-02-17T21:24:44.582Z] Time:          Tue Feb 17 2026 13:24:44 GMT-0800 (Pacific Standard Time)
+[debug] [2026-02-17T21:24:44.582Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\vijay\OneDrive\Documents\GitHub\RandoWebsiteDesign
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2026-02-17T21:25:26.868Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-17T21:25:26.869Z] > authorizing via signed-in user (dmcal2009@gmail.com)
+[debug] [2026-02-17T21:27:00.977Z] Checked if tokens are valid: true, expires at: 1771367082451
+[debug] [2026-02-17T21:27:00.978Z] Checked if tokens are valid: true, expires at: 1771367082451
+[debug] [2026-02-17T21:27:00.986Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2026-02-17T21:27:00.986Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"WebsiteDesignFBLA"}
+[debug] [2026-02-17T21:27:01.487Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2026-02-17T21:27:01.487Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_NOT_VALID","suggestedProjectId":"websitedesignfbla-79688"}
+[debug] [2026-02-17T21:27:05.326Z] Checked if tokens are valid: true, expires at: 1771367082451
+[debug] [2026-02-17T21:27:05.326Z] Checked if tokens are valid: true, expires at: 1771367082451
+[debug] [2026-02-17T21:27:05.328Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2026-02-17T21:27:05.328Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"WebsiteDesignFBLA2026"}
+[debug] [2026-02-17T21:27:05.472Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2026-02-17T21:27:05.472Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_NOT_VALID","suggestedProjectId":"websitedesignfbla2026"}
+[debug] [2026-02-17T21:27:08.573Z] Checked if tokens are valid: true, expires at: 1771367082451
+[debug] [2026-02-17T21:27:08.573Z] Checked if tokens are valid: true, expires at: 1771367082451
+[debug] [2026-02-17T21:27:08.576Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2026-02-17T21:27:08.576Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"WebsiteDesignFBLA2027"}
+[debug] [2026-02-17T21:27:08.777Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2026-02-17T21:27:08.777Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_NOT_VALID","suggestedProjectId":"websitedesignfbla2027"}
+[debug] [2026-02-17T21:27:13.552Z] Checked if tokens are valid: true, expires at: 1771367082451
+[debug] [2026-02-17T21:27:13.553Z] Checked if tokens are valid: true, expires at: 1771367082451
+[debug] [2026-02-17T21:27:13.554Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2026-02-17T21:27:13.554Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"WebsiteDesignFBLA20300"}
+[debug] [2026-02-17T21:27:13.676Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2026-02-17T21:27:13.677Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_NOT_VALID","suggestedProjectId":"websitedesignfbla20300"}
+[debug] [2026-02-17T21:27:17.320Z] Checked if tokens are valid: true, expires at: 1771367082451
+[debug] [2026-02-17T21:27:17.320Z] Checked if tokens are valid: true, expires at: 1771367082451
+[debug] [2026-02-17T21:27:17.322Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2026-02-17T21:27:17.322Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"WebsiteDesignFBLA20300000000"}
+[debug] [2026-02-17T21:27:17.478Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2026-02-17T21:27:17.479Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_NOT_VALID","suggestedProjectId":"websitedesignfbla20300000000"}
+[debug] [2026-02-17T21:32:46.126Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\vijay\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:518:28)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1132:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:271:20)
+    at ReadStream.emit (node:events:530:35)
+    at emitKeys (node:internal/readline/utils:370:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+    at ReadStream.emit (node:events:518:28)
+    at addChunk (node:internal/streams/readable:561:12)
+[error] 
+[error] Error: An unexpected error has occurred.

@@ -1,0 +1,243 @@
+.admin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: calc(100vh - 70px);
+}
+
+.admin-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.admin-header h1 {
+  font-size: 2.5rem;
+  color: var(--black);
+  margin-bottom: 0.5rem;
+}
+
+.admin-header p {
+  color: var(--gray-600);
+  font-size: 1.1rem;
+}
+
+.admin-warning {
+  background: #fef3c7;
+  border: 2px solid #f59e0b;
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.admin-warning h3 {
+  color: #92400e;
+  margin-bottom: 0.5rem;
+}
+
+.admin-warning p {
+  color: #78350f;
+  margin: 0;
+}
+
+.import-section {
+  margin-bottom: 3rem;
+}
+
+.import-section h2 {
+  color: var(--black);
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+.import-section > p {
+  color: var(--gray-600);
+  margin-bottom: 1.5rem;
+}
+
+.import-card {
+  background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 100%);
+  border: 2px solid var(--primary);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  text-align: center;
+}
+
+.import-card h3 {
+  color: var(--black);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.import-card p {
+  color: var(--gray-700);
+  margin-bottom: 1rem;
+}
+
+.import-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.import-card ul li {
+  color: var(--gray-700);
+  padding: 0.5rem 0;
+}
+
+.btn-import-all {
+  background: var(--primary-gradient);
+  color: var(--white);
+  padding: 1.25rem 3rem;
+  border: none;
+  border-radius: var(--radius-lg);
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-import-all:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-import-all:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.import-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.import-item {
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+}
+
+.import-item h3 {
+  color: var(--black);
+  margin-bottom: 0.75rem;
+  font-size: 1.3rem;
+}
+
+.import-item > p {
+  color: var(--gray-600);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.import-item ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.import-item ul li {
+  color: var(--gray-600);
+  padding: 0.4rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.import-item ul li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--success);
+  font-weight: 700;
+}
+
+.btn-import {
+  width: 100%;
+  background: var(--white);
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  padding: 1rem;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-import:hover:not(:disabled) {
+  background: var(--primary-gradient);
+  color: var(--white);
+  border-color: transparent;
+}
+
+.btn-import:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.admin-info {
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.admin-info h3 {
+  color: var(--black);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.info-section {
+  margin-bottom: 2rem;
+}
+
+.info-section h4 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.info-section ul {
+  padding-left: 2rem;
+}
+
+.info-section ul li {
+  color: var(--gray-700);
+  padding: 0.3rem 0;
+}
+
+.admin-note {
+  background: #d1fae5;
+  border: 2px solid var(--success);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+}
+
+.admin-note h3 {
+  color: #065f46;
+  margin-bottom: 1rem;
+}
+
+.admin-note p {
+  color: #064e3b;
+  margin-bottom: 0.75rem;
+}
+
+.admin-note ul {
+  padding-left: 2rem;
+  margin-top: 1rem;
+}
+
+.admin-note ul li {
+  color: #064e3b;
+  padding: 0.3rem 0;
+}
+
+@media (max-width: 768px) {
+  .import-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,266 @@
+[
+  {
+    "title": "Algebra 1 - Linear Equations Quiz",
+    "mathLevel": "Algebra 1",
+    "difficulty": "Easy",
+    "createdByName": "System",
+    "questions": [
+      {
+        "question": "Solve for x: 2x + 5 = 13",
+        "options": ["x = 3", "x = 4", "x = 8", "x = 9"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is the slope of the line y = 3x + 2?",
+        "options": ["2", "3", "5", "x"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Simplify: 3x + 2x",
+        "options": ["5x", "5x²", "6x", "x⁵"],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Solve for x: x - 7 = 10",
+        "options": ["x = 3", "x = 17", "x = -17", "x = 70"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is the y-intercept of y = 2x - 4?",
+        "options": ["2", "-4", "4", "-2"],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "title": "Geometry - Triangle Properties",
+    "mathLevel": "Geometry",
+    "difficulty": "Medium",
+    "createdByName": "System",
+    "questions": [
+      {
+        "question": "What is the sum of angles in a triangle?",
+        "options": ["90°", "180°", "270°", "360°"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "In a right triangle, what is the side opposite the right angle called?",
+        "options": ["Adjacent", "Opposite", "Hypotenuse", "Base"],
+        "correctAnswer": 2
+      },
+      {
+        "question": "What type of triangle has all sides equal?",
+        "options": ["Scalene", "Isosceles", "Equilateral", "Right"],
+        "correctAnswer": 2
+      },
+      {
+        "question": "The Pythagorean theorem is: a² + b² = ?",
+        "options": ["c", "c²", "2c", "c³"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "An isosceles triangle has how many equal sides?",
+        "options": ["0", "1", "2", "3"],
+        "correctAnswer": 2
+      }
+    ]
+  },
+  {
+    "title": "Calculus 1 - Derivatives Basics",
+    "mathLevel": "Calculus 1",
+    "difficulty": "Hard",
+    "createdByName": "System",
+    "questions": [
+      {
+        "question": "What is the derivative of x²?",
+        "options": ["x", "2x", "x²", "2"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is the power rule for derivatives?",
+        "options": ["d/dx(xⁿ) = nxⁿ", "d/dx(xⁿ) = nxⁿ⁻¹", "d/dx(xⁿ) = xⁿ⁻¹", "d/dx(xⁿ) = n"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is the derivative of a constant?",
+        "options": ["1", "0", "The constant itself", "Undefined"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "The derivative represents the _____ of a function.",
+        "options": ["Area", "Slope", "Volume", "Length"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is d/dx(5x³)?",
+        "options": ["5x²", "15x²", "3x²", "15x"],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "title": "Algebra 2 - Quadratic Functions",
+    "mathLevel": "Algebra 2",
+    "difficulty": "Medium",
+    "createdByName": "System",
+    "questions": [
+      {
+        "question": "What is the standard form of a quadratic equation?",
+        "options": ["y = mx + b", "ax² + bx + c = 0", "y = a(x-h)² + k", "x² + y² = r²"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is the vertex form of a quadratic?",
+        "options": ["y = mx + b", "ax² + bx + c", "y = a(x-h)² + k", "y = ax² + c"],
+        "correctAnswer": 2
+      },
+      {
+        "question": "The graph of a quadratic function is called a _____.",
+        "options": ["Line", "Circle", "Parabola", "Hyperbola"],
+        "correctAnswer": 2
+      },
+      {
+        "question": "How many solutions can a quadratic equation have?",
+        "options": ["Always 1", "0, 1, or 2", "Always 2", "Infinite"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "The quadratic formula is x = (-b ± √(b²-4ac)) / ?",
+        "options": ["a", "2a", "2", "4ac"],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "title": "Precalculus - Trigonometry",
+    "mathLevel": "Precalculus",
+    "difficulty": "Medium",
+    "createdByName": "System",
+    "questions": [
+      {
+        "question": "What is sin²θ + cos²θ equal to?",
+        "options": ["0", "1", "2", "tan²θ"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is the period of sin(x)?",
+        "options": ["π", "2π", "π/2", "4π"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "tan(θ) is equal to _____.",
+        "options": ["sin(θ)/cos(θ)", "cos(θ)/sin(θ)", "sin(θ) × cos(θ)", "1/sin(θ)"],
+        "correctAnswer": 0
+      },
+      {
+        "question": "What is cos(0)?",
+        "options": ["0", "1", "-1", "undefined"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "sin(90°) equals _____.",
+        "options": ["0", "1", "1/2", "√2/2"],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "title": "Statistics - Probability Basics",
+    "mathLevel": "Statistics",
+    "difficulty": "Easy",
+    "createdByName": "System",
+    "questions": [
+      {
+        "question": "If you flip a fair coin, what is the probability of getting heads?",
+        "options": ["0", "0.25", "0.5", "1"],
+        "correctAnswer": 2
+      },
+      {
+        "question": "What is the sum of all probabilities in a probability distribution?",
+        "options": ["0", "0.5", "1", "100"],
+        "correctAnswer": 2
+      },
+      {
+        "question": "If an event is certain to happen, its probability is _____.",
+        "options": ["0", "0.5", "1", "∞"],
+        "correctAnswer": 2
+      },
+      {
+        "question": "If an event is impossible, its probability is _____.",
+        "options": ["0", "0.5", "1", "-1"],
+        "correctAnswer": 0
+      },
+      {
+        "question": "What is the probability of rolling a 3 on a fair six-sided die?",
+        "options": ["1/2", "1/3", "1/6", "1/12"],
+        "correctAnswer": 2
+      }
+    ]
+  },
+  {
+    "title": "Calculus 2 - Integration",
+    "mathLevel": "Calculus 2",
+    "difficulty": "Hard",
+    "createdByName": "System",
+    "questions": [
+      {
+        "question": "What is the integral of x?",
+        "options": ["x² + C", "x²/2 + C", "2x + C", "x + C"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "The definite integral gives you the _____ under a curve.",
+        "options": ["Slope", "Area", "Volume", "Length"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is ∫1 dx?",
+        "options": ["0", "1", "x", "x + C"],
+        "correctAnswer": 3
+      },
+      {
+        "question": "Integration is the _____ of differentiation.",
+        "options": ["Same as", "Inverse", "Product", "Sum"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is ∫x² dx?",
+        "options": ["x³ + C", "x³/3 + C", "2x + C", "3x² + C"],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "title": "Pre-Algebra Fundamentals",
+    "mathLevel": "Pre-Algebra",
+    "difficulty": "Easy",
+    "createdByName": "System",
+    "questions": [
+      {
+        "question": "What is 5 + 3 × 2?",
+        "options": ["16", "11", "13", "10"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is the value of x in: x + 5 = 12?",
+        "options": ["5", "7", "17", "12"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Simplify: 2(x + 3)",
+        "options": ["2x + 3", "2x + 6", "x + 6", "2x + 5"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is (-3) × 4?",
+        "options": ["12", "-12", "7", "-7"],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is 15 ÷ 3?",
+        "options": ["3", "5", "45", "12"],
+        "correctAnswer": 1
+      }
+    ]
+  }
+]

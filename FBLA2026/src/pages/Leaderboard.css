@@ -1,0 +1,301 @@
+.leaderboard-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: calc(100vh - 70px);
+}
+
+.leaderboard-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.leaderboard-header h1 {
+  font-size: 2.5rem;
+  color: var(--black);
+  margin-bottom: 0.5rem;
+}
+
+.leaderboard-header p {
+  color: var(--gray-600);
+  font-size: 1.1rem;
+}
+
+.prize-banner {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: var(--white);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.prize-banner h2 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.prize-amount {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.prize-banner p {
+  opacity: 0.9;
+}
+
+.your-rank {
+  margin-bottom: 2rem;
+}
+
+.your-rank h3 {
+  color: var(--black);
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.rank-card {
+  background: var(--white);
+  border: 2px solid var(--primary);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.rank-position {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--primary);
+  min-width: 80px;
+  text-align: center;
+}
+
+.rank-info {
+  flex: 1;
+}
+
+.rank-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--black);
+  margin: 0 0 0.3rem 0;
+}
+
+.rank-points {
+  color: var(--gray-600);
+  margin: 0;
+}
+
+.leaderboard-list {
+  margin-bottom: 3rem;
+}
+
+.leaderboard-list h3 {
+  color: var(--black);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.rankings {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.rank-item {
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  transition: var(--transition);
+}
+
+.rank-item:hover {
+  transform: translateX(5px);
+  border-color: var(--primary);
+}
+
+.rank-item.top-three {
+  border-color: var(--primary);
+  background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 100%);
+}
+
+.rank-item.current-user {
+  border-color: var(--primary);
+  background: linear-gradient(135deg, #dbeafe 0%, #f0f9ff 100%);
+  font-weight: 600;
+}
+
+.rank-number {
+  font-size: 2rem;
+  font-weight: 700;
+  min-width: 60px;
+  text-align: center;
+}
+
+.rank-details {
+  flex: 1;
+}
+
+.user-name {
+  font-size: 1.2rem;
+  color: var(--black);
+  margin: 0 0 0.3rem 0;
+}
+
+.user-stats {
+  color: var(--gray-600);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.rank-badge {
+  background: var(--primary-gradient);
+  color: var(--white);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.leaderboard-info {
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+}
+
+.leaderboard-info h3 {
+  color: var(--black);
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.info-card {
+  text-align: center;
+  padding: 1.5rem;
+  background: var(--gray-50);
+  border-radius: var(--radius);
+}
+
+.info-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.info-card h4 {
+  color: var(--black);
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+}
+
+.info-card p {
+  color: var(--primary);
+  font-weight: 600;
+  margin: 0;
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--gray-500);
+  padding: 3rem;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .rank-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .rank-position {
+    min-width: auto;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
+   ADD THESE RULES TO YOUR EXISTING CSS FILES
+   (or paste into a global responsive.css)
+   ============================================ */
+
+/* ---- Auth.css additions ---- */
+@media (max-width: 600px) {
+  .auth-branding { display: none; }
+  .auth-form-side { padding: 1.5rem 1rem; }
+  .auth-header h2 { font-size: 1.8rem; }
+  .auth-box { max-width: 100%; }
+  .tab { font-size: 0.9rem; padding: 0.75rem; }
+}
+
+/* ---- Resources.css additions ---- */
+@media (max-width: 480px) {
+  .resources-container { padding: 1rem; }
+  .resources-header h1 { font-size: 1.8rem; }
+  .btn-upload { width: 100%; }
+  .resources-grid { grid-template-columns: 1fr; }
+  .modal-content { padding: 1.25rem; }
+  .resource-actions-modal { flex-direction: column; }
+}
+
+/* ---- Quizzes.css additions ---- */
+@media (max-width: 480px) {
+  .quizzes-container { padding: 1rem; }
+  .quizzes-header h1 { font-size: 1.8rem; }
+  .btn-create-quiz { width: 100%; }
+  .quizzes-grid { grid-template-columns: 1fr; }
+  .quiz-info { flex-direction: column; gap: 0.5rem; }
+  .score-circle { width: 120px; height: 120px; }
+  .score-number { font-size: 2.5rem; }
+  .answer-option { padding: 0.75rem; }
+}
+
+/* ---- Leaderboard.css additions ---- */
+@media (max-width: 480px) {
+  .leaderboard-container { padding: 1rem; }
+  .leaderboard-header h1 { font-size: 1.8rem; }
+  .prize-amount { font-size: 2rem; }
+  .rank-item { padding: 1rem; gap: 1rem; }
+  .rank-number { font-size: 1.5rem; min-width: 40px; }
+  .rank-badge { font-size: 0.85rem; padding: 0.4rem 0.75rem; }
+  .info-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---- Progress.css additions ---- */
+@media (max-width: 480px) {
+  .progress-container { padding: 1rem; }
+  .progress-header h1 { font-size: 1.8rem; }
+  .stats-overview { grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .overview-card { padding: 1rem; gap: 1rem; }
+  .overview-icon { font-size: 2rem; }
+  .overview-content h3 { font-size: 1.8rem; }
+  .progress-grid { grid-template-columns: 1fr; }
+}
+
+/* ---- Global touch targets ---- */
+@media (max-width: 768px) {
+  button, a, input, select, textarea {
+    min-height: 44px; /* Apple's recommended touch target size */
+  }
+
+  /* Prevent font size zoom on iOS when tapping inputs */
+  input, select, textarea {
+    font-size: 16px !important;
+  }
+}
